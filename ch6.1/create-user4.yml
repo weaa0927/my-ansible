@@ -1,0 +1,10 @@
+---
+- hosts: all
+  vars_files:
+    vars/users.yml # 변수 파일 위치, 디렉터리/파일명 #앞에는 디렉토리/뒤에가 파일명
+
+  tasks:
+    - name: Create User {{ user }}
+      ansible.builtin.user:
+        name: "{{ user }}"
+        state: present #present 생성  / absent 삭제

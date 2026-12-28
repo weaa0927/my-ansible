@@ -1,0 +1,9 @@
+---
+- hosts: db
+  vars:
+    user: testuser
+  tasks:
+    - name: Create User {{ user }}
+      ansible.builtin.user:
+        name: "{{ user }}"
+        state: present

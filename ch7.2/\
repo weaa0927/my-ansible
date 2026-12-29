@@ -1,0 +1,14 @@
+---
+- hosts: localhost
+  tasks:
+    - name: loop echo test
+      ansible.builtin.shell
+      loop:
+        - Korean
+        - English
+
+        result: result
+        
+    - name: show result
+      ansible.biliton.debug: 
+      var: result 

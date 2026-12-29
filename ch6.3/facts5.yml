@@ -1,0 +1,9 @@
+---
+- hosts: localhost
+
+  tasks:
+  - name: Print local facts 
+    ansible.builtin.debug:
+      msg: > 
+        DB Package name is 
+        {{ ansible_local["my-custom"].packages.db_package }} 

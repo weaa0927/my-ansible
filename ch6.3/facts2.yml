@@ -1,0 +1,9 @@
+---
+- hosts: db
+  
+  tasks:
+  - name: Print facts
+    ansible.builtin.debug:
+      msg: >
+        This node's host name is {{ ansible_facts.hostname } 
+        and the ip is {{ ansible_facts.default_ipv4.address }}
